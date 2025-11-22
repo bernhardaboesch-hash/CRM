@@ -666,7 +666,7 @@
                 <button class="btn" onclick="closeModal('contactMethodModal')">×</button>
             </div>
             <div class="form-grid">
-                <div class="form-group"><label data-i18n="details.method.type">Type</label><select id="methodType"><option data-i18n="details.method.phone">Phone</option><option data-i18n="details.method.email">Email</option><option data-i18n="details.method.whatsapp">WhatsApp</option><option data-i18n="details.method.linkedin">LinkedIn</option></select></div>
+                <div class="form-group"><label data-i18n="details.method.type">Type</label><select id="methodType"><option value="Phone" data-i18n="details.method.phone">Phone</option><option value="Email" data-i18n="details.method.email">Email</option><option value="WhatsApp" data-i18n="details.method.whatsapp">WhatsApp</option><option value="LinkedIn" data-i18n="details.method.linkedin">LinkedIn</option></select></div>
                 <div class="form-group"><label data-i18n="details.method.label">Label</label><input id="methodLabel"></div>
                 <div class="form-group full"><label data-i18n="details.method.value">Value</label><input id="methodValue"></div>
                 <div class="form-group full"><label><input type="checkbox" id="methodPrimary"> <span data-i18n="details.method.primary">Primary</span></label></div>
@@ -727,7 +727,7 @@
             <div class="form-grid">
                 <div class="form-group"><label data-i18n="history.date">Date</label><input type="date" id="histDate"></div>
                 <div class="form-group"><label data-i18n="history.time">Time</label><input type="time" id="histTime"></div>
-                <div class="form-group full"><label data-i18n="history.type">Type</label><select id="histType"><option data-i18n="history.type.email">Email</option><option data-i18n="history.type.call">Call</option><option data-i18n="history.type.whatsapp">WhatsApp</option><option data-i18n="history.type.linkedin">LinkedIn</option><option data-i18n="history.type.videocall">Videocall</option><option data-i18n="history.type.meeting">Meeting</option></select></div>
+                <div class="form-group full"><label data-i18n="history.type">Type</label><select id="histType"><option value="Email" data-i18n="history.type.email">Email</option><option value="Call" data-i18n="history.type.call">Call</option><option value="WhatsApp" data-i18n="history.type.whatsapp">WhatsApp</option><option value="LinkedIn" data-i18n="history.type.linkedin">LinkedIn</option><option value="Videocall" data-i18n="history.type.videocall">Videocall</option><option value="Meeting" data-i18n="history.type.meeting">Meeting</option></select></div>
                 <div class="form-group full"><label data-i18n="history.responsible">Responsible</label><input id="histResp"></div>
                 <div class="form-group full"><label data-i18n="history.description">Description</label><textarea id="histDesc"></textarea></div>
                 <div class="form-group full"><label data-i18n="history.followup">Follow-Up</label><textarea id="histFollow" rows="2"></textarea></div>
@@ -761,8 +761,8 @@
             </div>
             <div class="form-grid">
                 <div class="form-group full"><label data-i18n="tasks.title">Task Title</label><input id="taskTitle" placeholder="Call to follow up..." data-i18n-placeholder="tasks.title.placeholder"></div>
-                <div class="form-group"><label data-i18n="tasks.type">Type</label><select id="taskType"><option data-i18n="tasks.type.call">Call</option><option data-i18n="tasks.type.email">Email</option><option data-i18n="tasks.type.meeting">Meeting</option><option data-i18n="tasks.type.followup">Follow-up</option><option data-i18n="tasks.type.todo">To-do</option></select></div>
-                <div class="form-group"><label data-i18n="tasks.priority">Priority</label><select id="taskPriority"><option data-i18n="tasks.priority.medium">Medium</option><option data-i18n="tasks.priority.high">High</option><option data-i18n="tasks.priority.low">Low</option></select></div>
+                <div class="form-group"><label data-i18n="tasks.type">Type</label><select id="taskType"><option value="Call" data-i18n="tasks.type.call">Call</option><option value="Email" data-i18n="tasks.type.email">Email</option><option value="Meeting" data-i18n="tasks.type.meeting">Meeting</option><option value="Follow-up" data-i18n="tasks.type.followup">Follow-up</option><option value="To-do" data-i18n="tasks.type.todo">To-do</option></select></div>
+                <div class="form-group"><label data-i18n="tasks.priority">Priority</label><select id="taskPriority"><option value="Medium" data-i18n="tasks.priority.medium">Medium</option><option value="High" data-i18n="tasks.priority.high">High</option><option value="Low" data-i18n="tasks.priority.low">Low</option></select></div>
                 <div class="form-group"><label data-i18n="tasks.due.date">Due Date</label><input type="date" id="taskDueDate"></div>
                 <div class="form-group"><label data-i18n="tasks.due.time">Due Time</label><input type="time" id="taskDueTime"></div>
                 <div class="form-group full"><label data-i18n="tasks.description">Description</label><textarea id="taskDesc" rows="3"></textarea></div>
@@ -780,8 +780,8 @@
             </div>
             <div class="form-grid">
                 <div class="form-group full"><label data-i18n="quicklog.contact">Select Contact</label><select id="quickLogContact"></select></div>
-                <div class="form-group"><label data-i18n="quicklog.type">Activity Type</label><select id="quickLogType"><option data-i18n="quicklog.type.call">Call</option><option data-i18n="quicklog.type.email">Email</option><option data-i18n="quicklog.type.meeting">Meeting</option><option data-i18n="quicklog.type.whatsapp">WhatsApp</option><option data-i18n="quicklog.type.linkedin">LinkedIn</option></select></div>
-                <div class="form-group"><label data-i18n="quicklog.when">When</label><select id="quickLogWhen" onchange="toggleQuickLogDateTime()"><option data-i18n="quicklog.when.now">Now</option><option data-i18n="quicklog.when.custom">Custom</option></select></div>
+                <div class="form-group"><label data-i18n="quicklog.type">Activity Type</label><select id="quickLogType"><option value="Call" data-i18n="quicklog.type.call">Call</option><option value="Email" data-i18n="quicklog.type.email">Email</option><option value="Meeting" data-i18n="quicklog.type.meeting">Meeting</option><option value="WhatsApp" data-i18n="quicklog.type.whatsapp">WhatsApp</option><option value="LinkedIn" data-i18n="quicklog.type.linkedin">LinkedIn</option></select></div>
+                <div class="form-group"><label data-i18n="quicklog.when">When</label><select id="quickLogWhen" onchange="toggleQuickLogDateTime()"><option value="Now" data-i18n="quicklog.when.now">Now</option><option value="Custom" data-i18n="quicklog.when.custom">Custom</option></select></div>
                 <div class="form-group" id="quickLogDateGroup" style="display:none"><label data-i18n="quicklog.date">Date</label><input type="date" id="quickLogDate"></div>
                 <div class="form-group" id="quickLogTimeGroup" style="display:none"><label data-i18n="quicklog.time">Time</label><input type="time" id="quickLogTime"></div>
                 <div class="form-group full"><label data-i18n="quicklog.notes">Notes</label><textarea id="quickLogNotes" rows="3" placeholder="What was discussed?" data-i18n-placeholder="quicklog.notes.placeholder"></textarea></div>
@@ -798,7 +798,7 @@
             </div>
             <div class="form-grid">
                 <div class="form-group full"><label data-i18n="custom.name">Field Name</label><input id="customFieldName" placeholder="e.g., LinkedIn URL, Birthday" data-i18n-placeholder="custom.name.placeholder"></div>
-                <div class="form-group full"><label data-i18n="custom.type">Field Type</label><select id="customFieldType"><option data-i18n="custom.type.text">Text</option><option data-i18n="custom.type.number">Number</option><option data-i18n="custom.type.date">Date</option><option data-i18n="custom.type.url">URL</option><option data-i18n="custom.type.email">Email</option></select></div>
+                <div class="form-group full"><label data-i18n="custom.type">Field Type</label><select id="customFieldType"><option value="Text" data-i18n="custom.type.text">Text</option><option value="Number" data-i18n="custom.type.number">Number</option><option value="Date" data-i18n="custom.type.date">Date</option><option value="URL" data-i18n="custom.type.url">URL</option><option value="Email" data-i18n="custom.type.email">Email</option></select></div>
             </div>
             <button class="btn btn-success" onclick="saveCustomField()" style="margin-top:20px" data-i18n="custom.save">Add Field</button>
         </div>
@@ -2925,8 +2925,8 @@
         function renderBasicTab(c) {
             let h = '<div class="form-grid">';
             // PHASE A: Capitalized options
-            h += '<div class="form-group"><label><span data-i18n="basic.type">Type</span></label><select onchange="updateField(\'type\',this.value)"><option ' + (c.type === 'Individual' ? 'selected' : '') + ' data-i18n="basic.type.individual">Individual</option><option ' + (c.type === 'Organization' ? 'selected' : '') + ' data-i18n="basic.type.organization">Organization</option></select></div>';
-            h += '<div class="form-group"><label><span data-i18n="basic.status">Status</span></label><select onchange="updateField(\'status\',this.value)"><option ' + (c.status === 'Prospect' ? 'selected' : '') + ' data-i18n="basic.status.prospect">Prospect</option><option ' + (c.status === 'Customer' ? 'selected' : '') + ' data-i18n="basic.status.customer">Customer</option><option ' + (c.status === 'Partner' ? 'selected' : '') + ' data-i18n="basic.status.partner">Partner</option><option ' + (c.status === 'Inactive' ? 'selected' : '') + ' data-i18n="basic.status.inactive">Inactive</option></select></div>';
+            h += '<div class="form-group"><label><span data-i18n="basic.type">Type</span></label><select onchange="updateField(\'type\',this.value)"><option value="Individual" ' + (c.type === 'Individual' ? 'selected' : '') + ' data-i18n="basic.type.individual">Individual</option><option value="Organization" ' + (c.type === 'Organization' ? 'selected' : '') + ' data-i18n="basic.type.organization">Organization</option></select></div>';
+            h += '<div class="form-group"><label><span data-i18n="basic.status">Status</span></label><select onchange="updateField(\'status\',this.value)"><option value="Prospect" ' + (c.status === 'Prospect' ? 'selected' : '') + ' data-i18n="basic.status.prospect">Prospect</option><option value="Customer" ' + (c.status === 'Customer' ? 'selected' : '') + ' data-i18n="basic.status.customer">Customer</option><option value="Partner" ' + (c.status === 'Partner' ? 'selected' : '') + ' data-i18n="basic.status.partner">Partner</option><option value="Inactive" ' + (c.status === 'Inactive' ? 'selected' : '') + ' data-i18n="basic.status.inactive">Inactive</option></select></div>';
             
             // PHASE A: Profile Photo
             h += '<div class="form-group full"><label><span data-i18n="photo.profile">Profile Photo</span></label>';
