@@ -1,0 +1,598 @@
+Key,English,German,Spanish,French,Tagalog
+# ============================================================,,,,,
+# HEADER BUTTONS,,,,,
+# ============================================================,,,,,
+btn.new,New,Neu,Nuevo,Nouveau,Bago
+btn.quick_log,Quick Log,Schnellprotokoll,Registro Rápido,Journal Rapide,Mabilis na Tala
+btn.print,Print,Drucken,Imprimir,Imprimer,I-print
+btn.data,Data,Daten,Datos,Données,Data
+btn.help,Help,Hilfe,Ayuda,Aide,Tulong
+btn.clear_all,Clear All,Alles löschen,Borrar Todo,Tout Effacer,Burahin Lahat
+btn.settings,Settings,Einstellungen,Configuración,Paramètres,Mga Setting
+# ============================================================,,,,,
+# SEARCH & SIDEBAR,,,,,
+# ============================================================,,,,,
+search.placeholder,🔍 Search contacts...,🔍 Kontakte suchen...,🔍 Buscar contactos...,🔍 Rechercher des contacts...,🔍 Maghanap ng mga contact...
+search.field.name,Name,Name,Nombre,Nom,Pangalan
+search.field.company,Company,Firma,Empresa,Entreprise,Kumpanya
+search.field.tags,Tags,Schlagwörter,Etiquetas,Étiquettes,Mga Tag
+search.field.email,Email,E-Mail,Correo,E-mail,Email
+search.field.phone,Phone,Telefon,Teléfono,Téléphone,Telepono
+# ============================================================,,,,,
+# QUICK FILTERS,,,,,
+# ============================================================,,,,,
+sidebar.filters,QUICK FILTERS,SCHNELLFILTER,FILTROS RÁPIDOS,FILTRES RAPIDES,MABILIS NA FILTER
+filter.active,Active Contacts,Aktive Kontakte,Contactos Activos,Contacts Actifs,Aktibong Contact
+filter.inactive,Inactive Contacts,Inaktive Kontakte,Contactos Inactivos,Contacts Inactifs,Hindi Aktibong Contact
+filter.tasks,Has Pending Tasks,Hat ausstehende Aufgaben,Tiene Tareas Pendientes,A des Tâches en Attente,May Nakabinbing Gawain
+filter.individual,Individuals,Einzelpersonen,Individuos,Particuliers,Mga Indibidwal
+filter.organization,Organizations,Organisationen,Organizaciones,Organisations,Mga Organisasyon
+filter.clear,Clear All Filters,Alle Filter löschen,Borrar Todos los Filtros,Effacer Tous les Filtres,Burahin ang Lahat ng Filter
+# ============================================================,,,,,
+# EMPTY STATE,,,,,
+# ============================================================,,,,,
+empty.title,No Contact Selected,Kein Kontakt ausgewählt,Ningún Contacto Seleccionado,Aucun Contact Sélectionné,Walang Napiling Contact
+empty.subtitle,Select a contact or create a new one,Wählen Sie einen Kontakt aus oder erstellen Sie einen neuen,Seleccione un contacto o cree uno nuevo,Sélectionnez un contact ou créez-en un nouveau,Pumili ng contact o lumikha ng bago
+empty.shortcut,Press {key} for new contact,Drücken Sie {key} für neuen Kontakt,Presione {key} para nuevo contacto,Appuyez sur {key} pour un nouveau contact,Pindutin ang {key} para sa bagong contact
+# ============================================================,,,,,
+# CONTACT TABS,,,,,
+# ============================================================,,,,,
+tab.basic,Basic Info,Grundinfo,Información Básica,Informations de Base,Pangunahing Impormasyon
+tab.details,Contact Details,Kontaktdetails,Detalles de Contacto,Coordonnées,Mga Detalye ng Contact
+tab.tasks,Tasks,Aufgaben,Tareas,Tâches,Mga Gawain
+tab.history,History,Verlauf,Historial,Historique,Kasaysayan
+tab.custom,Custom Fields,Benutzerdefinierte Felder,Campos Personalizados,Champs Personnalisés,Mga Custom na Field
+tab.photos,Photos & Docs,Fotos & Dokumente,Fotos y Documentos,Photos et Documents,Mga Larawan at Dokumento
+# ============================================================,,,,,
+# BASIC INFO TAB,,,,,
+# ============================================================,,,,,
+basic.name,Name,Name,Nombre,Nom,Pangalan
+basic.name.placeholder,Enter full name,Vollständigen Namen eingeben,Ingrese nombre completo,Entrez le nom complet,Ilagay ang buong pangalan
+basic.company,Company,Firma,Empresa,Entreprise,Kumpanya
+basic.company.placeholder,Company/Organization name,Firmen-/Organisationsname,Nombre de empresa/organización,Nom de l'entreprise/organisation,Pangalan ng kumpanya/organisasyon
+basic.type,Contact Type,Kontakttyp,Tipo de Contacto,Type de Contact,Uri ng Contact
+basic.type.individual,Individual,Einzelperson,Individual,Particulier,Indibidwal
+basic.type.organization,Organization,Organisation,Organización,Organisation,Organisasyon
+basic.status,Status,Status,Estado,Statut,Katayuan
+basic.status.active,Active,Aktiv,Activo,Actif,Aktibo
+basic.status.inactive,Inactive,Inaktiv,Inactivo,Inactif,Hindi Aktibo
+basic.tags,Tags,Schlagwörter,Etiquetas,Étiquettes,Mga Tag
+basic.tags.placeholder,Add tags (e.g. VIP client vendor),Schlagwörter hinzufügen (z.B. VIP Kunde Lieferant),Agregar etiquetas (ej. cliente VIP proveedor),Ajouter des étiquettes (ex. client VIP fournisseur),Magdagdag ng mga tag (hal. VIP kliyente tagasuplay)
+basic.tags.max,Maximum 7 tags per contact allowed,Maximal 7 Schlagwörter pro Kontakt erlaubt,Máximo 7 etiquetas por contacto permitidas,Maximum 7 étiquettes par contact autorisées,Pinakamataas na 7 tag bawat contact ang pinapayagan
+basic.notes,Notes,Notizen,Notas,Notes,Mga Tala
+basic.notes.placeholder,Add notes about this contact...,Notizen zu diesem Kontakt hinzufügen...,Agregar notas sobre este contacto...,Ajouter des notes sur ce contact...,Magdagdag ng mga tala tungkol sa contact na ito...
+# ============================================================,,,,,
+# CONTACT DETAILS TAB,,,,,
+# ============================================================,,,,,
+details.addresses,Addresses,Adressen,Direcciones,Adresses,Mga Address
+details.address.add,Add Address,Adresse hinzufügen,Agregar Dirección,Ajouter une Adresse,Magdagdag ng Address
+details.address.type,Type,Typ,Tipo,Type,Uri
+details.address.type.home,Home,Privat,Casa,Domicile,Bahay
+details.address.type.work,Work,Arbeit,Trabajo,Travail,Trabaho
+details.address.type.other,Other,Andere,Otro,Autre,Iba pa
+details.address.label,Label,Bezeichnung,Etiqueta,Libellé,Label
+details.address.label.placeholder,e.g. Main Office Head Office,z.B. Hauptbüro Zentrale,ej. Oficina Principal Sede Central,par ex. Bureau Principal Siège Social,hal. Pangunahing Tanggapan Sentral na Opisina
+details.address.street,Street Address,Straße,Dirección,Adresse,Address ng Kalye
+details.address.city,City,Stadt,Ciudad,Ville,Lungsod
+details.address.state,State/Region,Bundesland/Region,Estado/Región,État/Région,Estado/Rehiyon
+details.address.zip,ZIP/Postal Code,PLZ/Postleitzahl,Código Postal,Code Postal,ZIP/Postal Code
+details.address.country,Country,Land,País,Pays,Bansa
+details.methods,Contact Methods,Kontaktmethoden,Métodos de Contacto,Méthodes de Contact,Mga Paraan ng Pakikipag-ugnayan
+details.method.add,Add Contact Method,Kontaktmethode hinzufügen,Agregar Método de Contacto,Ajouter une Méthode de Contact,Magdagdag ng Paraan ng Contact
+details.method.type.phone,Phone,Telefon,Teléfono,Téléphone,Telepono
+details.method.type.email,Email,E-Mail,Correo Electrónico,E-mail,Email
+details.method.type.whatsapp,WhatsApp,WhatsApp,WhatsApp,WhatsApp,WhatsApp
+details.method.type.linkedin,LinkedIn,LinkedIn,LinkedIn,LinkedIn,LinkedIn
+details.method.value,Value,Wert,Valor,Valeur,Halaga
+details.method.label,Label,Bezeichnung,Etiqueta,Libellé,Label
+details.method.label.placeholder,e.g. Mobile Direct Work,z.B. Mobil Direkt Arbeit,ej. Móvil Directo Trabajo,par ex. Mobile Direct Travail,hal. Mobile Direkta Trabaho
+details.social,Social Media,Soziale Medien,Redes Sociales,Réseaux Sociaux,Social Media
+details.social.add,Add Social Media,Soziale Medien hinzufügen,Agregar Redes Sociales,Ajouter des Réseaux Sociaux,Magdagdag ng Social Media
+details.social.platform,Platform,Plattform,Plataforma,Plateforme,Platform
+details.social.username,Username/URL,Benutzername/URL,Usuario/URL,Nom d'utilisateur/URL,Username/URL
+# ============================================================,,,,,
+# TASKS TAB,,,,,
+# ============================================================,,,,,
+tasks.add,Add Task,Aufgabe hinzufügen,Agregar Tarea,Ajouter une Tâche,Magdagdag ng Gawain
+tasks.title,Task Title,Aufgabentitel,Título de Tarea,Titre de la Tâche,Pamagat ng Gawain
+tasks.type,Type,Typ,Tipo,Type,Uri
+tasks.type.call,Call,Anruf,Llamada,Appel,Tawag
+tasks.type.email,Email,E-Mail,Correo,E-mail,Email
+tasks.type.meeting,Meeting,Besprechung,Reunión,Réunion,Pulong
+tasks.type.followup,Follow-up,Nachfassen,Seguimiento,Suivi,Follow-up
+tasks.type.todo,To-do,Zu erledigen,Tarea pendiente,À faire,Gagawin
+tasks.due,Due Date,Fälligkeitsdatum,Fecha de Vencimiento,Date d'Échéance,Petsa ng Deadline
+tasks.time,Time,Uhrzeit,Hora,Heure,Oras
+tasks.description,Description,Beschreibung,Descripción,Description,Paglalarawan
+tasks.pending,Pending Tasks,Ausstehende Aufgaben,Tareas Pendientes,Tâches en Attente,Nakabinbing Gawain
+tasks.completed,Completed,Abgeschlossen,Completadas,Terminées,Natapos na
+tasks.none,No tasks yet,Noch keine Aufgaben,No hay tareas aún,Pas encore de tâches,Wala pang mga gawain
+tasks.reminder,Task Reminder,Aufgabenerinnerung,Recordatorio de Tarea,Rappel de Tâche,Paalala sa Gawain
+tasks.reminder.view,View this contact now?,Diesen Kontakt jetzt anzeigen?,¿Ver este contacto ahora?,Voir ce contact maintenant?,Tingnan ang contact na ito ngayon?
+# ============================================================,,,,,
+# HISTORY TAB,,,,,
+# ============================================================,,,,,
+history.add,Add History Entry,Verlaufseintrag hinzufügen,Agregar Entrada de Historial,Ajouter une Entrée d'Historique,Magdagdag ng Entry sa Kasaysayan
+history.type,Type,Typ,Tipo,Type,Uri
+history.type.email,Email,E-Mail,Correo,E-mail,Email
+history.type.call,Call,Anruf,Llamada,Appel,Tawag
+history.type.whatsapp,WhatsApp,WhatsApp,WhatsApp,WhatsApp,WhatsApp
+history.type.linkedin,LinkedIn,LinkedIn,LinkedIn,LinkedIn,LinkedIn
+history.type.videocall,Videocall,Videoanruf,Videollamada,Appel vidéo,Videocall
+history.type.meeting,Meeting,Besprechung,Reunión,Réunion,Pulong
+history.date,Date & Time,Datum & Uhrzeit,Fecha y Hora,Date et Heure,Petsa at Oras
+history.notes,Notes,Notizen,Notas,Notes,Mga Tala
+history.notes.placeholder,What was discussed?,Was wurde besprochen?,¿Qué se discutió?,Qu'est-ce qui a été discuté?,Ano ang napag-usapan?
+history.followup,Follow-up Action,Nachfolgeaktion,Acción de Seguimiento,Action de Suivi,Aksyon na Susunod
+history.followup.placeholder,Next steps or action needed,Nächste Schritte oder erforderliche Maßnahmen,Próximos pasos o acción necesaria,Étapes suivantes ou action nécessaire,Susunod na hakbang o kinakailangang aksyon
+history.none,No history entries yet,Noch keine Verlaufseinträge,No hay entradas de historial aún,Pas encore d'entrées d'historique,Wala pang mga entry sa kasaysayan
+history.view,View History Entry,Verlaufseintrag anzeigen,Ver Entrada de Historial,Voir l'Entrée d'Historique,Tingnan ang Entry sa Kasaysayan
+# ============================================================,,,,,
+# CUSTOM FIELDS TAB,,,,,
+# ============================================================,,,,,
+custom.add,Add Custom Field,Benutzerdefiniertes Feld hinzufügen,Agregar Campo Personalizado,Ajouter un Champ Personnalisé,Magdagdag ng Custom na Field
+custom.name,Field Name,Feldname,Nombre del Campo,Nom du Champ,Pangalan ng Field
+custom.name.placeholder,e.g. LinkedIn URL Birthday,z.B. LinkedIn-URL Geburtstag,ej. URL de LinkedIn Cumpleaños,par ex. URL LinkedIn Anniversaire,hal. LinkedIn URL Kaarawan
+custom.type,Field Type,Feldtyp,Tipo de Campo,Type de Champ,Uri ng Field
+custom.type.text,Text,Text,Texto,Texte,Teksto
+custom.type.number,Number,Zahl,Número,Nombre,Numero
+custom.type.date,Date,Datum,Fecha,Date,Petsa
+custom.type.url,URL,URL,URL,URL,URL
+custom.type.email,Email,E-Mail,Correo,E-mail,Email
+custom.none,No custom fields defined,Keine benutzerdefinierten Felder definiert,No hay campos personalizados definidos,Aucun champ personnalisé défini,Walang custom na field na tinukoy
+custom.delete.confirm,"Delete custom field ""{name}""? This will remove the field from all contacts.","Benutzerdefiniertes Feld ""{name}"" löschen? Dadurch wird das Feld von allen Kontakten entfernt.","¿Eliminar campo personalizado ""{name}""? Esto eliminará el campo de todos los contactos.","Supprimer le champ personnalisé ""{name}""? Cela supprimera le champ de tous les contacts.","Tanggalin ang custom na field na ""{name}""? Tatanggalin nito ang field mula sa lahat ng contact."
+custom.name.required,Please enter a field name,Bitte geben Sie einen Feldnamen ein,Por favor ingrese un nombre de campo,Veuillez entrer un nom de champ,Mangyaring maglagay ng pangalan ng field
+custom.name.exists,A field with this name already exists,Ein Feld mit diesem Namen existiert bereits,Ya existe un campo con este nombre,Un champ avec ce nom existe déjà,May field na may pangalang ito na
+# ============================================================,,,,,
+# PHOTOS & DOCUMENTS TAB,,,,,
+# ============================================================,,,,,
+photo.profile,Profile Photo,Profilfoto,Foto de Perfil,Photo de Profil,Larawan ng Profile
+photo.profile.upload,Upload Profile Photo,Profilfoto hochladen,Subir Foto de Perfil,Télécharger une Photo de Profil,Mag-upload ng Larawan ng Profile
+photo.profile.remove,Remove Photo,Foto entfernen,Eliminar Foto,Supprimer la Photo,Alisin ang Larawan
+photo.profile.remove.confirm,Remove profile photo?,Profilfoto entfernen?,¿Eliminar foto de perfil?,Supprimer la photo de profil?,Alisin ang larawan ng profile?
+photo.profile.success,Profile photo uploaded successfully,Profilfoto erfolgreich hochgeladen,Foto de perfil subida exitosamente,Photo de profil téléchargée avec succès,Matagumpay na nai-upload ang larawan ng profile
+photo.profile.removed,Profile photo removed,Profilfoto entfernt,Foto de perfil eliminada,Photo de profil supprimée,Tinanggal ang larawan ng profile
+photo.additional,Additional Photos,Zusätzliche Fotos,Fotos Adicionales,Photos Supplémentaires,Karagdagang Larawan
+photo.additional.upload,Upload Photo,Foto hochladen,Subir Foto,Télécharger une Photo,Mag-upload ng Larawan
+photo.additional.remove,Remove,Entfernen,Eliminar,Supprimer,Alisin
+photo.additional.remove.confirm,Remove additional photo?,Zusätzliches Foto entfernen?,¿Eliminar foto adicional?,Supprimer la photo supplémentaire?,Alisin ang karagdagang larawan?
+photo.additional.success,Additional photo uploaded successfully,Zusätzliches Foto erfolgreich hochgeladen,Foto adicional subida exitosamente,Photo supplémentaire téléchargée avec succès,Matagumpay na nai-upload ang karagdagang larawan
+photo.additional.removed,Additional photo removed,Zusätzliches Foto entfernt,Foto adicional eliminada,Photo supplémentaire supprimée,Tinanggal ang karagdagang larawan
+doc.documents,Documents,Dokumente,Documentos,Documents,Mga Dokumento
+doc.upload,Upload Document,Dokument hochladen,Subir Documento,Télécharger un Document,Mag-upload ng Dokumento
+doc.name,Document Name,Dokumentname,Nombre del Documento,Nom du Document,Pangalan ng Dokumento
+doc.size,Size,Größe,Tamaño,Taille,Laki
+doc.uploaded,Uploaded,Hochgeladen,Subido,Téléchargé,Na-upload
+doc.download,Download,Herunterladen,Descargar,Télécharger,I-download
+doc.delete,Delete,Löschen,Eliminar,Supprimer,Tanggalin
+doc.delete.confirm,Delete this document?,Dieses Dokument löschen?,¿Eliminar este documento?,Supprimer ce document?,Tanggalin ang dokumentong ito?
+doc.success,"Document ""{name}"" uploaded successfully","Dokument ""{name}"" erfolgreich hochgeladen","Documento ""{name}"" subido exitosamente","Document ""{name}"" téléchargé avec succès","Matagumpay na nai-upload ang dokumento na ""{name}"""
+doc.deleted,Document deleted successfully,Dokument erfolgreich gelöscht,Documento eliminado exitosamente,Document supprimé avec succès,Matagumpay na tinanggal ang dokumento
+doc.error.upload,Error uploading document. Please try again.,Fehler beim Hochladen des Dokuments. Bitte versuchen Sie es erneut.,Error al subir documento. Por favor intente de nuevo.,Erreur lors du téléchargement du document. Veuillez réessayer.,May error sa pag-upload ng dokumento. Pakisubukan muli.
+doc.error.download,Error downloading document. Please try again.,Fehler beim Herunterladen des Dokuments. Bitte versuchen Sie es erneut.,Error al descargar documento. Por favor intente de nuevo.,Erreur lors du téléchargement du document. Veuillez réessayer.,May error sa pag-download ng dokumento. Pakisubukan muli.
+# ============================================================,,,,,
+# BUTTONS (COMMON),,,,,
+# ============================================================,,,,,
+btn.save,Save,Speichern,Guardar,Enregistrer,I-save
+btn.cancel,Cancel,Abbrechen,Cancelar,Annuler,Kanselahin
+btn.close,Close,Schließen,Cerrar,Fermer,Isara
+btn.delete,Delete,Löschen,Eliminar,Supprimer,Tanggalin
+btn.edit,Edit,Bearbeiten,Editar,Modifier,I-edit
+btn.add,Add,Hinzufügen,Agregar,Ajouter,Magdagdag
+btn.done,Done,Fertig,Hecho,Terminé,Tapos na
+btn.back,Back,Zurück,Atrás,Retour,Bumalik
+# ============================================================,,,,,
+# QUICK LOG MODAL,,,,,
+# ============================================================,,,,,
+quicklog.title,Quick Log Activity,Schnellprotokoll Aktivität,Registro Rápido de Actividad,Journal Rapide d'Activité,Mabilis na Tala ng Aktibidad
+quicklog.contact,Contact,Kontakt,Contacto,Contact,Contact
+quicklog.contact.select,Select contact...,Kontakt auswählen...,Seleccionar contacto...,Sélectionner le contact...,Pumili ng contact...
+quicklog.type,Activity Type,Aktivitätstyp,Tipo de Actividad,Type d'Activité,Uri ng Aktibidad
+quicklog.datetime,Date & Time,Datum & Uhrzeit,Fecha y Hora,Date et Heure,Petsa at Oras
+quicklog.custom,Custom,Benutzerdefiniert,Personalizado,Personnalisé,Custom
+quicklog.select.prompt,Please select a contact,Bitte wählen Sie einen Kontakt aus,Por favor seleccione un contacto,Veuillez sélectionner un contact,Mangyaring pumili ng contact
+quicklog.datetime.required,Please select date and time for custom activity time.,Bitte wählen Sie Datum und Uhrzeit für benutzerdefinierte Aktivitätszeit aus.,Por favor seleccione fecha y hora para hora de actividad personalizada.,Veuillez sélectionner la date et l'heure pour l'heure d'activité personnalisée.,Mangyaring pumili ng petsa at oras para sa custom na oras ng aktibidad.
+quicklog.datetime.invalid,Invalid date/time for activity.,Ungültiges Datum/Uhrzeit für Aktivität.,Fecha/hora no válida para actividad.,Date/heure non valide pour l'activité.,Hindi wasto ang petsa/oras para sa aktibidad.
+quicklog.success,Activity logged!,Aktivität protokolliert!,¡Actividad registrada!,Activité enregistrée!,Naitala ang aktibidad!
+# ============================================================,,,,,
+# SETTINGS MODAL,,,,,
+# ============================================================,,,,,
+settings.title,Settings,Einstellungen,Configuración,Paramètres,Mga Setting
+settings.choose,Choose a setting to configure:,Wählen Sie eine Einstellung zum Konfigurieren:,Elija una configuración para configurar:,Choisissez un paramètre à configurer:,Pumili ng setting na i-configure:
+settings.back,Back to Settings,Zurück zu Einstellungen,Volver a Configuración,Retour aux Paramètres,Bumalik sa Mga Setting
+settings.language.title,Language Settings,Spracheinstellungen,Configuración de Idioma,Paramètres de Langue,Mga Setting ng Wika
+settings.language.subtitle,Change interface language and manage translations,Sprache der Benutzeroberfläche ändern und Übersetzungen verwalten,Cambiar idioma de la interfaz y gestionar traducciones,Changer la langue de l'interface et gérer les traductions,Baguhin ang wika ng interface at pamahalaan ang mga salin
+settings.language.description,Choose your preferred language,Wählen Sie Ihre bevorzugte Sprache,Elija su idioma preferido,Choisissez votre langue préférée,Piliin ang iyong ginustong wika
+settings.language.label,Language:,Sprache:,Idioma:,Langue:,Wika:
+settings.language.coverage,Translation coverage:,Übersetzungsabdeckung:,Cobertura de traducción:,Couverture de traduction:,Saklaw ng salin:
+settings.translation.title,Translation Management,Übersetzungsverwaltung,Gestión de Traducciones,Gestion des Traductions,Pamamahala ng Salin
+settings.translation.description,Export to CSV translate offline then import,Als CSV exportieren offline übersetzen dann importieren,Exportar a CSV traducir sin conexión luego importar,Exporter en CSV traduire hors ligne puis importer,I-export sa CSV isalin offline pagkatapos i-import
+settings.translation.howto,How to translate:,So übersetzen Sie:,Cómo traducir:,Comment traduire:,Paano magsalin:
+settings.translation.step1,Export CSV with all strings,CSV mit allen Zeichenfolgen exportieren,Exportar CSV con todas las cadenas,Exporter le CSV avec toutes les chaînes,I-export ang CSV na may lahat ng string
+settings.translation.step2,Open in Excel/Sheets,In Excel/Sheets öffnen,Abrir en Excel/Sheets,Ouvrir dans Excel/Sheets,Buksan sa Excel/Sheets
+settings.translation.step3,Fill translation columns,Übersetzungsspalten ausfüllen,Llenar columnas de traducción,Remplir les colonnes de traduction,Punan ang mga column ng salin
+settings.translation.step4,Save and import CSV,CSV speichern und importieren,Guardar e importar CSV,Enregistrer et importer le CSV,I-save at i-import ang CSV
+settings.translation.step5,Select language above,Sprache oben auswählen,Seleccionar idioma arriba,Sélectionner la langue ci-dessus,Pumili ng wika sa itaas
+settings.password.title,Change Password,Passwort ändern,Cambiar Contraseña,Changer le Mot de Passe,Baguhin ang Password
+settings.password.subtitle,Update your account password,Ihr Kontopasswort aktualisieren,Actualizar su contraseña de cuenta,Mettre à jour votre mot de passe de compte,I-update ang iyong password ng account
+settings.password.description,Update your account password for security,Aktualisieren Sie Ihr Kontopasswort aus Sicherheitsgründen,Actualice su contraseña de cuenta por seguridad,Mettez à jour votre mot de passe de compte pour la sécurité,I-update ang iyong password ng account para sa seguridad
+settings.password.current,Current Password,Aktuelles Passwort,Contraseña Actual,Mot de Passe Actuel,Kasalukuyang Password
+settings.password.new,New Password,Neues Passwort,Nueva Contraseña,Nouveau Mot de Passe,Bagong Password
+settings.password.confirm,Confirm New Password,Neues Passwort bestätigen,Confirmar Nueva Contraseña,Confirmer le Nouveau Mot de Passe,Kumpirmahin ang Bagong Password
+settings.password.current_placeholder,Enter current password,Aktuelles Passwort eingeben,Ingrese contraseña actual,Entrez le mot de passe actuel,Ilagay ang kasalukuyang password
+settings.password.new_placeholder,Enter new password,Neues Passwort eingeben,Ingrese nueva contraseña,Entrez le nouveau mot de passe,Ilagay ang bagong password
+settings.password.confirm_placeholder,Re-enter new password,Neues Passwort erneut eingeben,Vuelva a ingresar nueva contraseña,Ré-entrez le nouveau mot de passe,Ilagay muli ang bagong password
+settings.password.btn_change,Change Password,Passwort ändern,Cambiar Contraseña,Changer le Mot de Passe,Baguhin ang Password
+settings.password.error_empty,Please fill all fields,Bitte füllen Sie alle Felder aus,Por favor complete todos los campos,Veuillez remplir tous les champs,Mangyaring punan ang lahat ng field
+settings.password.error_wrong,Current password is incorrect,Aktuelles Passwort ist falsch,La contraseña actual es incorrecta,Le mot de passe actuel est incorrect,Mali ang kasalukuyang password
+settings.password.error_mismatch,New passwords do not match,Neue Passwörter stimmen nicht überein,Las nuevas contraseñas no coinciden,Les nouveaux mots de passe ne correspondent pas,Hindi tugma ang mga bagong password
+settings.password.error_short,Password must be at least 4 characters,Passwort muss mindestens 4 Zeichen lang sein,La contraseña debe tener al menos 4 caracteres,Le mot de passe doit contenir au moins 4 caractères,Ang password ay dapat ay hindi bababa sa 4 karakter
+settings.password.success,Password changed successfully!,Passwort erfolgreich geändert!,¡Contraseña cambiada exitosamente!,Mot de passe changé avec succès!,Matagumpay na nabago ang password!
+# ============================================================,,,,,
+# DATA MENU (EXPORT/IMPORT/BACKUP),,,,,
+# ============================================================,,,,,
+data.export,Export Backup,Backup exportieren,Exportar Copia de Seguridad,Exporter la Sauvegarde,Mag-export ng Backup
+data.import,Import Backup,Backup importieren,Importar Copia de Seguridad,Importer la Sauvegarde,Mag-import ng Backup
+data.export.success,Backup exported ({count} contacts),Backup exportiert ({count} Kontakte),Copia de seguridad exportada ({count} contactos),Sauvegarde exportée ({count} contacts),Na-export ang backup ({count} contacts)
+data.import.success,Import successful! {count} contacts loaded,Import erfolgreich! {count} Kontakte geladen,¡Importación exitosa! {count} contactos cargados,Importation réussie! {count} contacts chargés,Matagumpay ang pag-import! {count} contacts na-load
+data.import.error,Error importing file. Please check the file format.,Fehler beim Importieren der Datei. Bitte überprüfen Sie das Dateiformat.,Error al importar archivo. Por favor verifique el formato del archivo.,Erreur lors de l'importation du fichier. Veuillez vérifier le format du fichier.,May error sa pag-import ng file. Pakisuri ang format ng file.
+# ============================================================,,,,,
+# CLEAR ALL DATA,,,,,
+# ============================================================,,,,,
+clear.prompt,Enter password to clear all data:,Geben Sie das Passwort ein um alle Daten zu löschen:,Ingrese contraseña para borrar todos los datos:,Entrez le mot de passe pour effacer toutes les données:,Ilagay ang password para burahin ang lahat ng data:
+clear.confirm,This will delete ALL contacts and data. Continue?,Dadurch werden ALLE Kontakte und Daten gelöscht. Fortfahren?,Esto eliminará TODOS los contactos y datos. ¿Continuar?,Cela supprimera TOUS les contacts et données. Continuer?,Tatanggalin nito ang LAHAT ng contacts at data. Magpatuloy?
+clear.success,All data cleared!,Alle Daten gelöscht!,¡Todos los datos borrados!,Toutes les données effacées!,Nabura na ang lahat ng data!
+clear.error,Incorrect password,Falsches Passwort,Contraseña incorrecta,Mot de passe incorrect,Mali ang password
+# ============================================================,,,,,
+# TOAST MESSAGES,,,,,
+# ============================================================,,,,,
+toast.saved,Contact saved successfully!,Kontakt erfolgreich gespeichert!,¡Contacto guardado exitosamente!,Contact enregistré avec succès!,Matagumpay na na-save ang contact!
+toast.deleted,{name} deleted,{name} gelöscht,{name} eliminado,{name} supprimé,Tinanggal ang {name}
+toast.language_changed,Language changed to {lang},Sprache geändert zu {lang},Idioma cambiado a {lang},Langue changée en {lang},Binago ang wika sa {lang}
+toast.translations_imported,Translations imported successfully!,Übersetzungen erfolgreich importiert!,¡Traducciones importadas exitosamente!,Traductions importées avec succès!,Matagumpay na na-import ang mga salin!
+toast.translations_exported,Exported {count} strings to CSV,{count} Zeichenfolgen in CSV exportiert,{count} cadenas exportadas a CSV,{count} chaînes exportées en CSV,Nag-export ng {count} strings sa CSV
+toast.csv_select,Please select a CSV file,Bitte wählen Sie eine CSV-Datei aus,Por favor seleccione un archivo CSV,Veuillez sélectionner un fichier CSV,Mangyaring pumili ng CSV file
+toast.csv_error,Failed to import: {error},Import fehlgeschlagen: {error},Error al importar: {error},Échec de l'importation: {error},Nabigo ang pag-import: {error}
+toast.contact_not_found,Contact not found,Kontakt nicht gefunden,Contacto no encontrado,Contact non trouvé,Hindi nahanap ang contact
+toast.autosave,Saved just now,Gerade eben gespeichert,Guardado justo ahora,Enregistré à l'instant,Na-save lang ngayon
+# ============================================================,,,,,
+# DELETE CONFIRMATIONS,,,,,
+# ============================================================,,,,,
+delete.contact.confirm,Delete this contact? This cannot be undone.,Diesen Kontakt löschen? Dies kann nicht rückgängig gemacht werden.,¿Eliminar este contacto? Esto no se puede deshacer.,Supprimer ce contact? Cela ne peut pas être annulé.,Tanggalin ang contact na ito? Hindi ito maaaring ibalik.
+delete.task.confirm,Delete this task?,Diese Aufgabe löschen?,¿Eliminar esta tarea?,Supprimer cette tâche?,Tanggalin ang gawain na ito?
+delete.history.confirm,Delete this history entry?,Diesen Verlaufseintrag löschen?,¿Eliminar esta entrada de historial?,Supprimer cette entrée d'historique?,Tanggalin ang entry sa kasaysayan na ito?
+delete.address.confirm,Delete this address?,Diese Adresse löschen?,¿Eliminar esta dirección?,Supprimer cette adresse?,Tanggalin ang address na ito?
+delete.method.confirm,Delete this contact method?,Diese Kontaktmethode löschen?,¿Eliminar este método de contacto?,Supprimer cette méthode de contact?,Tanggalin ang paraan ng contact na ito?
+delete.social.confirm,Delete this social media profile?,Dieses Social-Media-Profil löschen?,¿Eliminar este perfil de redes sociales?,Supprimer ce profil de réseau social?,Tanggalin ang profile ng social media na ito?
+# ============================================================,,,,,
+# VALIDATION MESSAGES,,,,,
+# ============================================================,,,,,
+validation.required.title,Please enter task title and due date,Bitte geben Sie Aufgabentitel und Fälligkeitsdatum ein,Por favor ingrese título de tarea y fecha de vencimiento,Veuillez entrer le titre de la tâche et la date d'échéance,Mangyaring maglagay ng pamagat ng gawain at petsa ng deadline
+validation.required.datetime,Please enter both date and time,Bitte geben Sie sowohl Datum als auch Uhrzeit ein,Por favor ingrese tanto fecha como hora,Veuillez entrer à la fois la date et l'heure,Mangyaring maglagay ng petsa at oras
+validation.required.field,Please enter a field name,Bitte geben Sie einen Feldnamen ein,Por favor ingrese un nombre de campo,Veuillez entrer un nom de champ,Mangyaring maglagay ng pangalan ng field
+validation.duplicate.field,A field with this name already exists,Ein Feld mit diesem Namen existiert bereits,Ya existe un campo con este nombre,Un champ avec ce nom existe déjà,May field na may pangalang ito na
+validation.select.contact,Please select a contact,Bitte wählen Sie einen Kontakt aus,Por favor seleccione un contacto,Veuillez sélectionner un contact,Mangyaring pumili ng contact
+# ============================================================,,,,,
+# DATABASE UPGRADE MESSAGES,,,,,
+# ============================================================,,,,,
+db.upgrade.inprogress,Database is being upgraded. Please reload the page.,Datenbank wird aktualisiert. Bitte laden Sie die Seite neu.,La base de datos se está actualizando. Por favor recargue la página.,La base de données est en cours de mise à niveau. Veuillez recharger la page.,Nag-upgrade ang database. Mangyaring i-reload ang page.
+db.upgrade.close_tabs,Please close all other tabs with this CRM open then refresh this page.,Bitte schließen Sie alle anderen Tabs mit diesem geöffneten CRM und aktualisieren Sie dann diese Seite.,Por favor cierre todas las demás pestañas con este CRM abierto y luego actualice esta página.,Veuillez fermer tous les autres onglets avec ce CRM ouvert puis actualiser cette page.,Mangyaring isara ang lahat ng ibang tab na may bukas na CRM na ito pagkatapos i-refresh ang page na ito.
+db.upgrade.success,Database upgraded to support larger files with photos!,Datenbank aktualisiert um größere Dateien mit Fotos zu unterstützen!,¡Base de datos actualizada para admitir archivos más grandes con fotos!,Base de données mise à niveau pour prendre en charge des fichiers plus volumineux avec des photos!,Na-upgrade ang database para suportahan ang mas malalaking file na may mga larawan!
+# ============================================================,,,,,
+# HELP MODAL,,,,,
+# ============================================================,,,,,
+help.title,Help & Documentation,Hilfe & Dokumentation,Ayuda y Documentación,Aide et Documentation,Tulong at Dokumentasyon
+help.download,Download Manual (PDF),Handbuch herunterladen (PDF),Descargar Manual (PDF),Télécharger le Manuel (PDF),I-download ang Manual (PDF)
+help.tab.quick,Quick Help,Schnellhilfe,Ayuda Rápida,Aide Rapide,Mabilis na Tulong
+help.tab.manual,User Manual,Benutzerhandbuch,Manual de Usuario,Manuel d'Utilisation,Manual ng Gumagamit
+help.tab.faq,FAQ,FAQ,FAQ,FAQ,FAQ
+# ============================================================,,,,,
+# BASIC INFO TAB - ADDITIONAL FIELDS,,,,,
+# ============================================================,,,,,
+basic.prefix,Prefix,Präfix,Prefijo,Préfixe,Prefix
+basic.first_name,First Name,Vorname,Primer Nombre,Prénom,Unang Pangalan
+basic.middle,Middle,Zweiter Name,Segundo Nombre,Deuxième Prénom,Gitnang Pangalan
+basic.last_name,Last Name,Nachname,Apellido,Nom de Famille,Apelyido
+basic.suffix,Suffix,Suffix,Sufijo,Suffixe,Suffix
+basic.display_name,Display Name,Anzeigename,Nombre para Mostrar,Nom d'Affichage,Pangalang Ipapakita
+basic.title,Title,Position,Cargo,Titre,Posisyon
+basic.department,Department,Abteilung,Departamento,Département,Departamento
+basic.website,Website,Webseite,Sitio Web,Site Web,Website
+basic.industry,Industry,Branche,Industria,Industrie,Industriya
+basic.rating,Rating,Bewertung,Calificación,Évaluation,Rating
+basic.rating.none,None,Keine,Ninguna,Aucune,Wala
+# ============================================================,,,,,
+# NEW TRANSLATIONS FOR REMAINING MODALS AND MESSAGES,,,,,
+# ============================================================,,,,,
+details.method.add,Add Contact Method,Kontaktmethode hinzufügen,Agregar Método de Contacto,Ajouter Méthode de Contact,Magdagdag ng Paraan ng Pakikipag-ugnayan
+details.method.edit,Edit Contact Method,Kontaktmethode bearbeiten,Editar Método de Contacto,Modifier Méthode de Contact,I-edit ang Paraan ng Pakikipag-ugnayan
+details.method.view,View Contact Method,Kontaktmethode anzeigen,Ver Método de Contacto,Voir Méthode de Contact,Tingnan ang Paraan ng Pakikipag-ugnayan
+details.method.type,Type,Typ,Tipo,Type,Uri
+details.method.label,Label,Bezeichnung,Etiqueta,Étiquette,Label
+details.method.value,Value,Wert,Valor,Valeur,Halaga
+details.method.primary,Primary,Primär,Principal,Principal,Pangunahin
+details.method.phone,Phone,Telefon,Teléfono,Téléphone,Telepono
+details.method.email,Email,E-Mail,Correo,E-mail,Email
+details.method.whatsapp,WhatsApp,WhatsApp,WhatsApp,WhatsApp,WhatsApp
+details.method.linkedin,LinkedIn,LinkedIn,LinkedIn,LinkedIn,LinkedIn
+details.social.add,Add Social Media,Social Media hinzufügen,Agregar Redes Sociales,Ajouter Réseaux Sociaux,Magdagdag ng Social Media
+details.social.edit,Edit Social Media,Social Media bearbeiten,Editar Redes Sociales,Modifier Réseaux Sociaux,I-edit ang Social Media
+details.social.view,View Social Media,Social Media anzeigen,Ver Redes Sociales,Voir Réseaux Sociaux,Tingnan ang Social Media
+details.social.platform,Platform,Plattform,Plataforma,Plateforme,Platform
+details.social.platform.placeholder,"LinkedIn, Facebook, GitHub","LinkedIn, Facebook, GitHub","LinkedIn, Facebook, GitHub","LinkedIn, Facebook, GitHub","LinkedIn, Facebook, GitHub"
+details.social.url,URL,URL,URL,URL,URL
+details.social.url.placeholder,https://,https://,https://,https://,https://
+history.add,Add History Entry,Verlaufseintrag hinzufügen,Agregar Entrada de Historial,Ajouter Entrée d'Historique,Magdagdag ng Entry sa Kasaysayan
+history.edit,Edit History Entry,Verlaufseintrag bearbeiten,Editar Entrada de Historial,Modifier Entrée d'Historique,I-edit ang Entry sa Kasaysayan
+history.view,View History Entry,Verlaufseintrag anzeigen,Ver Entrada de Historial,Voir Entrée d'Historique,Tingnan ang Entry sa Kasaysayan
+history.date,Date,Datum,Fecha,Date,Petsa
+history.time,Time,Uhrzeit,Hora,Heure,Oras
+history.type,Type,Typ,Tipo,Type,Uri
+history.type.email,Email,E-Mail,Correo,E-mail,Email
+history.type.call,Call,Anruf,Llamada,Appel,Tawag
+history.type.whatsapp,WhatsApp,WhatsApp,WhatsApp,WhatsApp,WhatsApp
+history.type.linkedin,LinkedIn,LinkedIn,LinkedIn,LinkedIn,LinkedIn
+history.type.videocall,Videocall,Videoanruf,Videollamada,Visioconférence,Video Call
+history.type.meeting,Meeting,Besprechung,Reunión,Réunion,Pulong
+history.responsible,Responsible,Verantwortlich,Responsable,Responsable,Responsable
+history.description,Description,Beschreibung,Descripción,Description,Paglalarawan
+history.followup,Follow-Up,Nachverfolgung,Seguimiento,Suivi,Follow-Up
+history.followup.action,Follow-Up Action,Nachverfolgungsaktion,Acción de Seguimiento,Action de Suivi,Aksyon sa Follow-Up
+history.datetime,Date & Time,Datum & Uhrzeit,Fecha y Hora,Date et Heure,Petsa at Oras
+tasks.add,Add Task,Aufgabe hinzufügen,Agregar Tarea,Ajouter Tâche,Magdagdag ng Gawain
+tasks.edit,Edit Task,Aufgabe bearbeiten,Editar Tarea,Modifier Tâche,I-edit ang Gawain
+tasks.title,Task Title,Aufgabentitel,Título de Tarea,Titre de Tâche,Pamagat ng Gawain
+tasks.title.placeholder,Call to follow up...,Anruf zur Nachverfolgung...,Llamar para seguimiento...,Appeler pour suivi...,Tumawag para sa follow-up...
+tasks.type,Type,Typ,Tipo,Type,Uri
+tasks.type.call,Call,Anruf,Llamada,Appel,Tawag
+tasks.type.email,Email,E-Mail,Correo,E-mail,Email
+tasks.type.meeting,Meeting,Besprechung,Reunión,Réunion,Pulong
+tasks.type.followup,Follow-up,Nachverfolgung,Seguimiento,Suivi,Follow-up
+tasks.type.todo,To-do,Zu erledigen,Por hacer,À faire,Gagawin
+tasks.priority,Priority,Priorität,Prioridad,Priorité,Priyoridad
+tasks.priority.high,High,Hoch,Alta,Élevée,Mataas
+tasks.priority.medium,Medium,Mittel,Media,Moyenne,Katamtaman
+tasks.priority.low,Low,Niedrig,Baja,Basse,Mababa
+tasks.due.date,Due Date,Fälligkeitsdatum,Fecha de Vencimiento,Date d'Échéance,Petsa ng Deadline
+tasks.due.time,Due Time,Fälligkeitszeit,Hora de Vencimiento,Heure d'Échéance,Oras ng Deadline
+tasks.description,Description,Beschreibung,Descripción,Description,Paglalarawan
+tasks.reminder,Set reminder (1 hour before),Erinnerung setzen (1 Stunde vorher),Establecer recordatorio (1 hora antes),Définir rappel (1 heure avant),Magtakda ng paalala (1 oras bago)
+tasks.save,Save Task,Aufgabe speichern,Guardar Tarea,Enregistrer Tâche,I-save ang Gawain
+quicklog.title,Quick Log Activity,Aktivität schnell protokollieren,Registro Rápido de Actividad,Journal Rapide d'Activité,Mabilis na Tala ng Aktibidad
+quicklog.contact,Select Contact,Kontakt auswählen,Seleccionar Contacto,Sélectionner Contact,Pumili ng Contact
+quicklog.type,Activity Type,Aktivitätstyp,Tipo de Actividad,Type d'Activité,Uri ng Aktibidad
+quicklog.type.call,Call,Anruf,Llamada,Appel,Tawag
+quicklog.type.email,Email,E-Mail,Correo,E-mail,Email
+quicklog.type.meeting,Meeting,Besprechung,Reunión,Réunion,Pulong
+quicklog.type.whatsapp,WhatsApp,WhatsApp,WhatsApp,WhatsApp,WhatsApp
+quicklog.type.linkedin,LinkedIn,LinkedIn,LinkedIn,LinkedIn,LinkedIn
+quicklog.when,When,Wann,Cuándo,Quand,Kailan
+quicklog.when.now,Now,Jetzt,Ahora,Maintenant,Ngayon
+quicklog.when.custom,Custom,Benutzerdefiniert,Personalizado,Personnalisé,Pasadya
+quicklog.date,Date,Datum,Fecha,Date,Petsa
+quicklog.time,Time,Uhrzeit,Hora,Heure,Oras
+quicklog.notes,Notes,Notizen,Notas,Notes,Mga Tala
+quicklog.notes.placeholder,What was discussed?,Was wurde besprochen?,¿Qué se discutió?,Qu'est-ce qui a été discuté?,Ano ang pinag-usapan?
+quicklog.save,Log Activity,Aktivität protokollieren,Registrar Actividad,Enregistrer Activité,Itala ang Aktibidad
+custom.add,Add Custom Field,Benutzerdefiniertes Feld hinzufügen,Agregar Campo Personalizado,Ajouter Champ Personnalisé,Magdagdag ng Custom Field
+custom.name,Field Name,Feldname,Nombre del Campo,Nom du Champ,Pangalan ng Field
+custom.name.placeholder,"e.g., LinkedIn URL, Birthday","z.B. LinkedIn URL, Geburtstag","ej. URL de LinkedIn, Cumpleaños","ex. URL LinkedIn, Anniversaire","hal. LinkedIn URL, Kaarawan"
+custom.type,Field Type,Feldtyp,Tipo de Campo,Type de Champ,Uri ng Field
+custom.type.text,Text,Text,Texto,Texte,Teksto
+custom.type.number,Number,Zahl,Número,Nombre,Numero
+custom.type.date,Date,Datum,Fecha,Date,Petsa
+custom.type.url,URL,URL,URL,URL,URL
+custom.type.email,Email,E-Mail,Correo,E-mail,Email
+custom.save,Add Field,Feld hinzufügen,Agregar Campo,Ajouter Champ,Magdagdag ng Field
+details.address.add,Add Address,Adresse hinzufügen,Agregar Dirección,Ajouter Adresse,Magdagdag ng Address
+details.address.edit,Edit Address,Adresse bearbeiten,Editar Dirección,Modifier Adresse,I-edit ang Address
+help.title,❓ Help & Documentation,❓ Hilfe & Dokumentation,❓ Ayuda y Documentación,❓ Aide et Documentation,❓ Tulong at Dokumentasyon
+help.download,📥 Download Manual (PDF),📥 Handbuch herunterladen (PDF),📥 Descargar Manual (PDF),📥 Télécharger Manuel (PDF),📥 I-download ang Manual (PDF)
+help.tab.quick,⚡ Quick Help,⚡ Schnellhilfe,⚡ Ayuda Rápida,⚡ Aide Rapide,⚡ Mabilis na Tulong
+help.tab.manual,📖 User Manual,📖 Benutzerhandbuch,📖 Manual de Usuario,📖 Manuel Utilisateur,📖 Manwal ng User
+help.tab.faq,❓ FAQ,❓ FAQ,❓ Preguntas Frecuentes,❓ FAQ,❓ Mga Madalas Itanong
+data.title,💾 Data Management,💾 Datenverwaltung,💾 Gestión de Datos,💾 Gestion des Données,💾 Pamamahala ng Data
+data.version,✅ VERSION 3.0 - Complete with Storage Monitoring,✅ VERSION 3.0 - Komplett mit Speicherüberwachung,✅ VERSIÓN 3.0 - Completo con Monitoreo de Almacenamiento,✅ VERSION 3.0 - Complet avec Surveillance du Stockage,✅ BERSYON 3.0 - Kumpleto na may Monitoring ng Storage
+data.export.title,📤 Export & Backup,📤 Export & Backup,📤 Exportar y Respaldar,📤 Exporter et Sauvegarder,📤 I-export at I-backup
+data.export.description,Download your complete CRM database as a JSON file,Laden Sie Ihre vollständige CRM-Datenbank als JSON-Datei herunter,Descargue su base de datos CRM completa como archivo JSON,Téléchargez votre base de données CRM complète en fichier JSON,I-download ang iyong kumpletong CRM database bilang JSON file
+data.export.button,📥 Export All Data (JSON Backup),📥 Alle Daten exportieren (JSON Backup),📥 Exportar Todos los Datos (Respaldo JSON),📥 Exporter Toutes les Données (Sauvegarde JSON),📥 I-export ang Lahat ng Data (JSON Backup)
+data.import.title,📥 Import & Restore,📥 Import & Wiederherstellen,📥 Importar y Restaurar,📥 Importer et Restaurer,📥 I-import at I-restore
+data.import.description,Restore from a JSON backup or import contacts from CSV,Aus JSON-Backup wiederherstellen oder Kontakte aus CSV importieren,Restaurar desde respaldo JSON o importar contactos desde CSV,Restaurer depuis une sauvegarde JSON ou importer des contacts depuis CSV,I-restore mula sa JSON backup o mag-import ng contacts mula sa CSV
+data.import.json,📄 Import JSON Backup,📄 JSON Backup importieren,📄 Importar Respaldo JSON,📄 Importer Sauvegarde JSON,📄 I-import ang JSON Backup
+data.import.csv,📊 Import CSV File,📊 CSV-Datei importieren,📊 Importar Archivo CSV,📊 Importer Fichier CSV,📊 I-import ang CSV File
+data.duplicates.title,🔍 Duplicate Detection,🔍 Duplikaterkennung,🔍 Detección de Duplicados,🔍 Détection de Doublons,🔍 Pagtuklas ng Duplicate
+data.duplicates.description,Find and manage duplicate contacts in your database,Duplikate Kontakte in Ihrer Datenbank finden und verwalten,Buscar y gestionar contactos duplicados en su base de datos,Trouver et gérer les contacts en double dans votre base de données,Hanapin at pamahalaan ang duplicate na contacts sa iyong database
+data.duplicates.button,🔎 Find Duplicate Contacts,🔎 Duplikate Kontakte finden,🔎 Buscar Contactos Duplicados,🔎 Trouver Contacts en Double,🔎 Hanapin ang Duplicate na Contacts
+data.validation.title,✅ Data Validation,✅ Datenvalidierung,✅ Validación de Datos,✅ Validation des Données,✅ Pagpapatunay ng Data
+data.validation.description,Check for data quality issues,Datenqualitätsprobleme überprüfen,Verificar problemas de calidad de datos,Vérifier les problèmes de qualité des données,Suriin ang mga isyu sa kalidad ng data
+data.validation.button,🔧 Validate All Data,🔧 Alle Daten validieren,🔧 Validar Todos los Datos,🔧 Valider Toutes les Données,🔧 I-validate ang Lahat ng Data
+data.photo.migration.title,🔄 Photo Migration (Phase 3),🔄 Foto-Migration (Phase 3),🔄 Migración de Fotos (Fase 3),🔄 Migration de Photos (Phase 3),🔄 Paglipat ng Larawan (Yugto 3)
+data.photo.migration.description,Convert old Base64 photos to efficient blob storage (~30% space savings),Alte Base64-Fotos in effizienten Blob-Speicher konvertieren (~30% Speicherersparnis),Convertir fotos Base64 antiguas a almacenamiento blob eficiente (~30% ahorro de espacio),Convertir anciennes photos Base64 en stockage blob efficace (~30% économie d'espace),I-convert ang lumang Base64 na larawan sa efficient na blob storage (~30% space savings)
+data.photo.migration.button,⚡ Migrate Photos to Blob Storage,⚡ Fotos zu Blob-Speicher migrieren,⚡ Migrar Fotos a Almacenamiento Blob,⚡ Migrer Photos vers Stockage Blob,⚡ Ilipat ang Larawan sa Blob Storage
+data.doc.migration.title,📄 Document Migration (Phase 4),📄 Dokumentenmigration (Phase 4),📄 Migración de Documentos (Fase 4),📄 Migration de Documents (Phase 4),📄 Paglipat ng Dokumento (Yugto 4)
+data.doc.migration.description,"Convert old Base64 documents to efficient blob storage (PDFs, etc.)","Alte Base64-Dokumente in effizienten Blob-Speicher konvertieren (PDFs, etc.)","Convertir documentos Base64 antiguos a almacenamiento blob eficiente (PDFs, etc.)","Convertir anciens documents Base64 en stockage blob efficace (PDFs, etc.)","I-convert ang lumang Base64 na dokumento sa efficient na blob storage (PDFs, atbp.)"
+data.doc.migration.button,⚡ Migrate Documents to Blob Storage,⚡ Dokumente zu Blob-Speicher migrieren,⚡ Migrar Documentos a Almacenamiento Blob,⚡ Migrer Documents vers Stockage Blob,⚡ Ilipat ang Dokumento sa Blob Storage
+data.stats.title,📊 Database Statistics,📊 Datenbankstatistiken,📊 Estadísticas de Base de Datos,📊 Statistiques de Base de Données,📊 Estadistika ng Database
+data.storage.title,💾 Storage Monitoring (Phase 5),💾 Speicherüberwachung (Phase 5),💾 Monitoreo de Almacenamiento (Fase 5),💾 Surveillance du Stockage (Phase 5),💾 Monitoring ng Storage (Yugto 5)
+data.csv.mapping.title,📊 Map CSV Fields,📊 CSV-Felder zuordnen,📊 Mapear Campos CSV,📊 Mapper Champs CSV,📊 I-map ang CSV Fields
+data.csv.mapping.description,Match your CSV columns to CRM fields:,Ordnen Sie Ihre CSV-Spalten CRM-Feldern zu:,Relacione sus columnas CSV con campos CRM:,Faire correspondre vos colonnes CSV aux champs CRM:,Itugma ang iyong CSV columns sa CRM fields:
+data.csv.mapping.import,✓ Import Contacts,✓ Kontakte importieren,✓ Importar Contactos,✓ Importer Contacts,✓ I-import ang Contacts
+data.merge.title,🔀 Merge Duplicate Contacts,🔀 Duplikate Kontakte zusammenführen,🔀 Combinar Contactos Duplicados,🔀 Fusionner Contacts en Double,🔀 Pagsamahin ang Duplicate na Contacts
+data.merge.description,Select which values to keep for the merged contact:,"Wählen Sie aus, welche Werte für den zusammengeführten Kontakt behalten werden sollen:",Seleccione qué valores conservar para el contacto combinado:,Sélectionnez les valeurs à conserver pour le contact fusionné:,Pumili kung aling mga halaga ang itatago para sa pinagsama na contact:
+data.merge.button,🔀 Merge Contacts,🔀 Kontakte zusammenführen,🔀 Combinar Contactos,🔀 Fusionner Contacts,🔀 Pagsamahin ang Contacts
+alert.tags.max,⚠️ Maximum 7 tags per contact allowed,⚠️ Maximal 7 Tags pro Kontakt erlaubt,⚠️ Máximo 7 etiquetas por contacto permitidas,⚠️ Maximum 7 étiquettes par contact autorisées,⚠️ Maximum 7 tags bawat contact lamang
+alert.field.required,Please enter a field name,Bitte geben Sie einen Feldnamen ein,Por favor ingrese un nombre de campo,Veuillez entrer un nom de champ,Pakipasok ang pangalan ng field
+alert.field.exists,A field with this name already exists,Ein Feld mit diesem Namen existiert bereits,Ya existe un campo con este nombre,Un champ avec ce nom existe déjà,May field na na may ganitong pangalan
+alert.task.required,Please enter task title and due date,Bitte geben Sie Aufgabentitel und Fälligkeitsdatum ein,Por favor ingrese título de tarea y fecha de vencimiento,Veuillez entrer le titre de la tâche et la date d'échéance,Pakipasok ang pamagat ng gawain at petsa ng deadline
+alert.contact.required,Please select a contact,Bitte wählen Sie einen Kontakt aus,Por favor seleccione un contacto,Veuillez sélectionner un contact,Pakipili ng contact
+alert.datetime.required,Please select date and time for custom activity time.,Bitte wählen Sie Datum und Uhrzeit für die benutzerdefinierte Aktivitätszeit.,Por favor seleccione fecha y hora para la hora de actividad personalizada.,Veuillez sélectionner la date et l'heure pour l'heure d'activité personnalisée.,Pakipili ng petsa at oras para sa pasadyang oras ng aktibidad.
+alert.datetime.invalid,Invalid date/time for activity.,Ungültiges Datum/Uhrzeit für Aktivität.,Fecha/hora inválida para actividad.,Date/heure invalide pour l'activité.,Di-wastong petsa/oras para sa aktibidad.
+alert.activity.logged,✅ Activity logged!,✅ Aktivität protokolliert!,✅ ¡Actividad registrada!,✅ Activité enregistrée!,✅ Naitala ang aktibidad!
+alert.history.datetime.required,Please enter both date and time,Bitte geben Sie Datum und Uhrzeit ein,Por favor ingrese fecha y hora,Veuillez entrer la date et l'heure,Pakipasok ang petsa at oras
+alert.clear.success,✅ All data cleared!,✅ Alle Daten gelöscht!,✅ ¡Todos los datos borrados!,✅ Toutes les données effacées!,✅ Nabura na ang lahat ng data!
+alert.password.incorrect,❌ Incorrect password,❌ Falsches Passwort,❌ Contraseña incorrecta,❌ Mot de passe incorrect,❌ Maling password
+alert.db.upgrade,Database is being upgraded. Please reload the page.,Datenbank wird aktualisiert. Bitte laden Sie die Seite neu.,La base de datos se está actualizando. Por favor recargue la página.,La base de données est en cours de mise à niveau. Veuillez recharger la page.,Ina-upgrade ang database. Paki-reload ang page.
+alert.db.blocked,"Please close all other tabs with this CRM open, then refresh this page.","Bitte schließen Sie alle anderen Tabs mit diesem CRM, und aktualisieren Sie dann diese Seite.","Por favor cierre todas las demás pestañas con este CRM abierto, luego actualice esta página.","Veuillez fermer tous les autres onglets avec ce CRM ouvert, puis actualiser cette page.","Pakisara ang lahat ng ibang tabs na may bukas na CRM, pagkatapos i-refresh ang page na ito."
+confirm.delete.contact,Delete this contact? This cannot be undone.,Diesen Kontakt löschen? Dies kann nicht rückgängig gemacht werden.,¿Eliminar este contacto? Esto no se puede deshacer.,Supprimer ce contact? Cela ne peut pas être annulé.,Burahin ang contact na ito? Hindi ito maaaring ibalik.
+confirm.delete.field,"Delete custom field ""{name}""? This will remove the field from all contacts.","Benutzerdefiniertes Feld ""{name}"" löschen? Dadurch wird das Feld aus allen Kontakten entfernt.","¿Eliminar campo personalizado ""{name}""? Esto eliminará el campo de todos los contactos.","Supprimer le champ personnalisé ""{name}""? Cela supprimera le champ de tous les contacts.","Burahin ang custom field na ""{name}""? Aalisin nito ang field sa lahat ng contacts."
+confirm.delete.task,Delete this task?,Diese Aufgabe löschen?,¿Eliminar esta tarea?,Supprimer cette tâche?,Burahin ang gawain na ito?
+confirm.delete.address,Delete this address?,Diese Adresse löschen?,¿Eliminar esta dirección?,Supprimer cette adresse?,Burahin ang address na ito?
+confirm.delete.method,Delete this contact method?,Diese Kontaktmethode löschen?,¿Eliminar este método de contacto?,Supprimer cette méthode de contact?,Burahin ang paraan ng pakikipag-ugnayan na ito?
+confirm.delete.social,Delete this social media profile?,Dieses Social-Media-Profil löschen?,¿Eliminar este perfil de redes sociales?,Supprimer ce profil de réseaux sociaux?,Burahin ang social media profile na ito?
+confirm.delete.history,Delete this history entry?,Diesen Verlaufseintrag löschen?,¿Eliminar esta entrada de historial?,Supprimer cette entrée d'historique?,Burahin ang entry sa kasaysayan na ito?
+confirm.remove.photo,Remove profile photo?,Profilfoto entfernen?,¿Eliminar foto de perfil?,Supprimer la photo de profil?,Alisin ang larawan ng profile?
+confirm.remove.photo.additional,Remove additional photo?,Zusätzliches Foto entfernen?,¿Eliminar foto adicional?,Supprimer la photo supplémentaire?,Alisin ang karagdagang larawan?
+confirm.delete.document,Delete this document?,Dieses Dokument löschen?,¿Eliminar este documento?,Supprimer ce document?,Burahin ang dokumento na ito?
+confirm.clear.all,This will delete ALL contacts and data. Continue?,Dadurch werden ALLE Kontakte und Daten gelöscht. Fortfahren?,Esto eliminará TODOS los contactos y datos. ¿Continuar?,Cela supprimera TOUS les contacts et les données. Continuer?,Buburahin nito ang LAHAT ng contacts at data. Magpatuloy?
+prompt.clear.password,⚠️ Enter password to clear all data:,"⚠️ Passwort eingeben, um alle Daten zu löschen:",⚠️ Ingrese contraseña para borrar todos los datos:,⚠️ Entrez le mot de passe pour effacer toutes les données:,⚠️ Ipasok ang password para burahin ang lahat ng data:
+toast.contact.saved,Contact saved successfully!,Kontakt erfolgreich gespeichert!,¡Contacto guardado exitosamente!,Contact enregistré avec succès!,Matagumpay na na-save ang contact!
+toast.contact.deleted,{name} deleted,{name} gelöscht,{name} eliminado,{name} supprimé,Binura ang {name}
+toast.contact.notfound,Contact not found,Kontakt nicht gefunden,Contacto no encontrado,Contact non trouvé,Hindi nahanap ang contact
+toast.photo.uploaded,Profile photo uploaded successfully,Profilfoto erfolgreich hochgeladen,Foto de perfil subida exitosamente,Photo de profil téléchargée avec succès,Matagumpay na nag-upload ng larawan ng profile
+toast.photo.error,Failed to upload photo: {error},Foto konnte nicht hochgeladen werden: {error},Error al subir foto: {error},Échec du téléchargement de la photo: {error},Nabigo ang pag-upload ng larawan: {error}
+toast.photo.removed,Profile photo removed,Profilfoto entfernt,Foto de perfil eliminada,Photo de profil supprimée,Inalis ang larawan ng profile
+toast.photo.additional.uploaded,Additional photo uploaded successfully,Zusätzliches Foto erfolgreich hochgeladen,Foto adicional subida exitosamente,Photo supplémentaire téléchargée avec succès,Matagumpay na nag-upload ng karagdagang larawan
+toast.photo.additional.removed,Additional photo removed,Zusätzliches Foto entfernt,Foto adicional eliminada,Photo supplémentaire supprimée,Inalis ang karagdagang larawan
+toast.document.uploaded,"Document ""{name}"" uploaded successfully","Dokument ""{name}"" erfolgreich hochgeladen","Documento ""{name}"" subido exitosamente","Document ""{name}"" téléchargé avec succès","Matagumpay na nag-upload ng dokumento na ""{name}"""
+toast.document.error,Error uploading document. Please try again.,Fehler beim Hochladen des Dokuments. Bitte versuchen Sie es erneut.,Error al subir documento. Por favor intente nuevamente.,Erreur lors du téléchargement du document. Veuillez réessayer.,May error sa pag-upload ng dokumento. Pakisubukan muli.
+toast.document.download.error,Error downloading document. Please try again.,Fehler beim Herunterladen des Dokuments. Bitte versuchen Sie es erneut.,Error al descargar documento. Por favor intente nuevamente.,Erreur lors du téléchargement du document. Veuillez réessayer.,May error sa pag-download ng dokumento. Pakisubukan muli.
+basic.status.prospect,Prospect,Interessent,Prospecto,Prospect,Prospect
+basic.status.customer,Customer,Kunde,Cliente,Client,Customer
+basic.status.partner,Partner,Partner,Socio,Partenaire,Kasosyo
+tab.tags,Tags & Custom,Tags & Benutzerdefiniert,Etiquetas y Personalizado,Étiquettes et Personnalisé,Mga Tag at Custom
+tab.additional,Additional Info,Zusätzliche Info,Información Adicional,Informations Supplémentaires,Karagdagang Impormasyon
+tab.addresses,Addresses,Adressen,Direcciones,Adresses,Mga Address
+tab.contacts,Contact Methods,Kontaktmethoden,Métodos de Contacto,Méthodes de Contact,Mga Paraan ng Pakikipag-ugnayan
+tab.timeline,Timeline,Zeitverlauf,Línea de Tiempo,Chronologie,Timeline
+tab.documents,Documents,Dokumente,Documentos,Documents,Mga Dokumento
+tab.notes,Notes,Notizen,Notas,Notes,Mga Tala
+tab.reports,Reports,Berichte,Informes,Rapports,Mga Ulat
+custom.title,Custom Fields,Benutzerdefinierte Felder,Campos Personalizados,Champs Personnalisés,Mga Custom na Field
+toast.backup_exported,Backup exported ({count} contacts),Backup exportiert ({count} Kontakte),Copia de seguridad exportada ({count} contactos),Sauvegarde exportée ({count} contacts),Nag-export ng backup ({count} contacts)
+toast.import_successful,Import successful! {count} contacts loaded,Import erfolgreich! {count} Kontakte geladen,¡Importación exitosa! {count} contactos cargados,Importation réussie! {count} contacts chargés,Matagumpay ang pag-import! {count} contacts na-load
+toast.import_error,Error importing file. Please check the file format.,Fehler beim Importieren der Datei. Bitte überprüfen Sie das Dateiformat.,Error al importar el archivo. Por favor verifique el formato del archivo.,Erreur lors de l'importation du fichier. Veuillez vérifier le format du fichier.,May error sa pag-import ng file. Pakisuri ang format ng file.
+toast.database_upgraded,Database upgraded to support larger files with photos!,Datenbank aktualisiert um größere Dateien mit Fotos zu unterstützen!,¡Base de datos actualizada para soportar archivos más grandes con fotos!,Base de données mise à niveau pour prendre en charge des fichiers plus volumineux avec des photos!,Na-upgrade ang database para suportahan ang mas malalaking file na may mga larawan!
+toast.document_deleted,Document deleted successfully,Dokument erfolgreich gelöscht,Documento eliminado exitosamente,Document supprimé avec succès,Matagumpay na natanggal ang dokumento
+toast.select_contact,Please select a contact first,Bitte wählen Sie zuerst einen Kontakt aus,Por favor seleccione un contacto primero,Veuillez d'abord sélectionner un contact,Mangyaring pumili muna ng contact
+toast.print_dialog,"Opening print dialog... Select ""Save as PDF""","Öffne Druckdialog... Wählen Sie ""Als PDF speichern""","Abriendo diálogo de impresión... Seleccione ""Guardar como PDF""","Ouverture de la boîte de dialogue d'impression... Sélectionnez ""Enregistrer au format PDF""","Binubuksan ang print dialog... Piliin ang ""Save as PDF"""
+toast.exported_to,Exported to {filename},Exportiert nach {filename},Exportado a {filename},Exporté vers {filename},Nag-export sa {filename}
+toast.select_report,Please select a report type first,Bitte wählen Sie zuerst einen Berichtstyp aus,Por favor seleccione un tipo de informe primero,Veuillez d'abord sélectionner un type de rapport,Mangyaring pumili muna ng uri ng ulat
+toast.email_client,Opening email client...,Öffne E-Mail-Client...,Abriendo cliente de correo...,Ouverture du client de messagerie...,Binubuksan ang email client...
+toast.generating_pdf,Generating PDF... This may take a moment.,PDF wird erstellt... Dies kann einen Moment dauern.,Generando PDF... Esto puede tardar un momento.,Génération du PDF... Cela peut prendre un moment.,Gumagawa ng PDF... Maaaring tumagal ito ng kaunti.
+toast.pdf_downloaded,PDF downloaded successfully!,PDF erfolgreich heruntergeladen!,¡PDF descargado exitosamente!,PDF téléchargé avec succès!,Matagumpay na na-download ang PDF!
+app.title,CRM System,CRM-System,Sistema CRM,Système CRM,Sistema ng CRM
+basic.characters,characters,Zeichen,caracteres,caractères,mga karakter
+basic.remarks,Remarks,Bemerkungen,Observaciones,Remarques,Mga Puna
+basic.tags.instruction,Add tags (max 7),Tags hinzufügen (max 7),Agregar etiquetas (máx 7),Ajouter des étiquettes (max 7),Magdagdag ng mga tag (max 7)
+btn.view,View,Ansehen,Ver,Voir,Tingnan
+common.select,Select,Auswählen,Seleccionar,Sélectionner,Pumili
+details.address,Address,Adresse,Dirección,Adresse,Address
+details.address.line1,Address Line 1,Adresszeile 1,Línea de dirección 1,Ligne d'adresse 1,Linya ng Address 1
+details.address.line2,Address Line 2,Adresszeile 2,Línea de dirección 2,Ligne d'adresse 2,Linya ng Address 2
+details.address.line3,Address Line 3,Adresszeile 3,Línea de dirección 3,Ligne d'adresse 3,Linya ng Address 3
+details.address.pobox,PO Box,Postfach,Apartado postal,Boîte postale,PO Box
+details.address.primary,Primary,Primär,Principal,Principal,Pangunahing
+details.address.view,View Address,Adresse ansehen,Ver dirección,Voir l'adresse,Tingnan ang Address
+details.addresses.none,No addresses added yet,Noch keine Adressen hinzugefügt,Aún no se han agregado direcciones,Aucune adresse ajoutée pour l'instant,Wala pang naidagdag na mga address
+details.methods.none,No contact methods added yet,Noch keine Kontaktmethoden hinzugefügt,Aún no se han agregado métodos de contacto,Aucune méthode de contact ajoutée pour l'instant,Wala pang naidagdag na mga paraan ng pakikipag-ugnayan
+details.social.none,No social media profiles added yet,Noch keine Social-Media-Profile hinzugefügt,Aún no se han agregado perfiles de redes sociales,Aucun profil de réseau social ajouté pour l'instant,Wala pang naidagdag na mga social media profile
+doc.document,Document,Dokument,Documento,Document,Dokumento
+doc.none,No documents uploaded yet,Noch keine Dokumente hochgeladen,Aún no se han subido documentos,Aucun document téléchargé pour l'instant,Wala pang nai-upload na mga dokumento
+history.actions,Actions,Aktionen,Acciones,Actions,Mga Aksyon
+history.new,New Entry,Neuer Eintrag,Nueva entrada,Nouvelle entrée,Bagong Entry
+history.title,History,Verlauf,Historial,Historique,Kasaysayan
+tasks.completed_on,Completed on,Abgeschlossen am,Completado el,Terminé le,Natapos noong
+tasks.done,Done,Erledigt,Hecho,Terminé,Tapos na
+tasks.new,New Task,Neue Aufgabe,Nueva tarea,Nouvelle tâche,Bagong Gawain
+tasks.overdue,Overdue,Überfällig,Vencido,En retard,Nakaraang Deadline
+tasks.today,Due Today,Heute fällig,Vence hoy,À échéance aujourd'hui,Deadline Ngayon
+timeline.by,by,von,por,par,ni
+timeline.none,No activity recorded yet,Noch keine Aktivität erfasst,Aún no se ha registrado actividad,Aucune activité enregistrée pour l'instant,Wala pang naitala na aktibidad
+timeline.title,Timeline,Zeitverlauf,Línea de tiempo,Chronologie,Timeline
+reports.export,Export,Exportieren,Exportar,Exporter,I-export
+reports.share,Share,Teilen,Compartir,Partager,Ibahagi
+reports.export_pdf,Export PDF,PDF exportieren,Exportar PDF,Exporter le PDF,I-export ang PDF
+reports.csv_timeline,CSV (Timeline),CSV (Zeitverlauf),CSV (Línea de tiempo),CSV (Chronologie),CSV (Timeline)
+reports.csv_tasks,CSV (Tasks),CSV (Aufgaben),CSV (Tareas),CSV (Tâches),CSV (Mga Gawain)
+reports.csv_history,CSV (History),CSV (Verlauf),CSV (Historial),CSV (Historique),CSV (Kasaysayan)
+reports.email_report,Email Report,Bericht per E-Mail,Informe por correo,Envoyer le rapport par e-mail,I-email ang Ulat
+reports.print,Print,Drucken,Imprimir,Imprimer,I-print
+reports.available,Available Reports,Verfügbare Berichte,Informes disponibles,Rapports disponibles,Mga Available na Ulat
+reports.generate,Generate detailed reports for this contact,Detaillierte Berichte für diesen Kontakt erstellen,Generar informes detallados para este contacto,Générer des rapports détaillés pour ce contact,Gumawa ng detalyadong ulat para sa contact na ito
+reports.back,Back to Reports,Zurück zu Berichten,Volver a informes,Retour aux rapports,Bumalik sa Mga Ulat
+reports.overview.title,Overview,Übersicht,Vista general,Aperçu,Pangkalahatang-ideya
+reports.overview.desc,Quick summary with key info and activity metrics,Schnelle Zusammenfassung mit wichtigen Informationen und Aktivitätsmetriken,Resumen rápido con información clave y métricas de actividad,Résumé rapide avec des informations clés et des métriques d'activité,Mabilis na buod na may mahalagang impormasyon at mga sukatan ng aktibidad
+reports.detailed.title,Detailed,Detailliert,Detallado,Détaillé,Detalyado
+reports.detailed.desc,Complete information including addresses and methods,Vollständige Informationen einschließlich Adressen und Methoden,Información completa incluyendo direcciones y métodos,Informations complètes incluant les adresses et les méthodes,Kumpletong impormasyon kasama ang mga address at paraan
+reports.timeline.title,Timeline,Zeitverlauf,Línea de tiempo,Chronologie,Timeline
+reports.timeline.desc,Chronological view of all activities,Chronologische Ansicht aller Aktivitäten,Vista cronológica de todas las actividades,Vue chronologique de toutes les activités,Kronolohikal na view ng lahat ng aktibidad
+reports.tasks.title,Tasks,Aufgaben,Tareas,Tâches,Mga Gawain
+reports.tasks.desc,Pending and completed tasks with due dates,Ausstehende und erledigte Aufgaben mit Fälligkeitsdaten,Tareas pendientes y completadas con fechas de vencimiento,Tâches en attente et terminées avec dates d'échéance,Nakabinbing at natapos na mga gawain na may deadline
+reports.history.title,History,Verlauf,Historial,Historique,Kasaysayan
+reports.history.desc,Detailed interaction history and follow-ups,Detaillierte Interaktionshistorie und Nachverfolgungen,Historial detallado de interacciones y seguimientos,Historique détaillé des interactions et suivis,Detalyadong kasaysayan ng pakikipag-ugnayan at mga follow-up
+reports.daterange,Date Range,Datumsbereich,Rango de fechas,Plage de dates,Saklaw ng Petsa
+reports.daterange.all,All Time,Gesamter Zeitraum,Todo el tiempo,Tout le temps,Lahat ng Panahon
+reports.daterange.7days,Last 7 Days,Letzte 7 Tage,Últimos 7 días,7 derniers jours,Huling 7 Araw
+reports.daterange.30days,Last 30 Days,Letzte 30 Tage,Últimos 30 días,30 derniers jours,Huling 30 Araw
+reports.daterange.90days,Last 90 Days,Letzte 90 Tage,Últimos 90 días,90 derniers jours,Huling 90 Araw
+reports.daterange.custom,Custom,Benutzerdefiniert,Personalizado,Personnalisé,Custom
+reports.daterange.from,From,Von,Desde,De,Mula
+reports.daterange.to,To,Bis,Hasta,À,Hanggang
+reports.summary,Summary Report,Zusammenfassender Bericht,Informe resumido,Rapport récapitulatif,Buod ng Ulat
+reports.contact,Contact,Kontakt,Contacto,Contact,Contact
+reports.company,Company,Firma,Empresa,Entreprise,Kumpanya
+reports.generated,Generated,Erstellt,Generado,Généré,Nilikha
+reports.contact_info,Contact Information,Kontaktinformationen,Información de contacto,Coordonnées,Impormasyon ng Contact
+reports.full_name,Full Name,Vollständiger Name,Nombre completo,Nom complet,Buong Pangalan
+reports.email,Email,E-Mail,Correo electrónico,E-mail,Email
+reports.phone,Phone,Telefon,Teléfono,Téléphone,Telepono
+reports.position,Position,Position,Posición,Poste,Posisyon
+reports.type,Type,Typ,Tipo,Type,Uri
+reports.status,Status,Status,Estado,Statut,Katayuan
+reports.created,Created,Erstellt,Creado,Créé,Nilikha
+reports.activity,Activity Statistics,Aktivitätsstatistiken,Estadísticas de actividad,Statistiques d'activité,Mga Estadistika ng Aktibidad
+reports.total_tasks,Total Tasks,Gesamtaufgaben,Tareas totales,Tâches totales,Kabuuang Gawain
+reports.completed_tasks,Completed Tasks,Abgeschlossene Aufgaben,Tareas completadas,Tâches terminées,Natapos na Gawain
+reports.pending_tasks,Pending Tasks,Ausstehende Aufgaben,Tareas pendientes,Tâches en attente,Nakabinbing Gawain
+reports.overdue_tasks,Overdue Tasks,Überfällige Aufgaben,Tareas vencidas,Tâches en retard,Mga Gawain na Lampas sa Deadline
+reports.total_history,Total History Entries,Gesamte Verlaufseinträge,Entradas de historial totales,Entrées d'historique totales,Kabuuang History Entries
+reports.recent_activity,Recent Activity,Letzte Aktivität,Actividad reciente,Activité récente,Kamakailang Aktibidad
+reports.no_activity,No activity recorded,Keine Aktivität erfasst,No se registró actividad,Aucune activité enregistrée,Walang naitala na aktibidad
+reports.addresses,Addresses,Adressen,Direcciones,Adresses,Mga Address
+reports.contact_methods,Contact Methods,Kontaktmethoden,Métodos de contacto,Méthodes de contact,Mga Paraan ng Pakikipag-ugnayan
+reports.social,Social Media,Soziale Medien,Redes sociales,Réseaux sociaux,Social Media
+reports.tasks_section,Tasks,Aufgaben,Tareas,Tâches,Mga Gawain
+reports.history_section,Interaction History,Interaktionshistorie,Historial de interacciones,Historique des interactions,Kasaysayan ng Pakikipag-ugnayan
+reports.notes,Notes,Notizen,Notas,Notes,Mga Tala
+reports.custom_fields,Custom Fields,Benutzerdefinierte Felder,Campos personalizados,Champs personnalisés,Mga Custom na Field
+reports.timeline_section,Activity Timeline,Aktivitätsverlauf,Línea de tiempo de actividad,Chronologie d'activité,Timeline ng Aktibidad
+reports.entries,entries,Einträge,entradas,entrées,mga entry
+reports.no_activities,No activities recorded,Keine Aktivitäten erfasst,No se registraron actividades,Aucune activité enregistrée,Walang naitala na aktibidad
+reports.date_time,Date & Time,Datum & Uhrzeit,Fecha y hora,Date & Heure,Petsa & Oras
+reports.description,Description,Beschreibung,Descripción,Description,Paglalarawan
+reports.responsible,Responsible,Verantwortlich,Responsable,Responsable,Nag-asikaso
+reports.followup,Follow-up,Folgeaktion,Seguimiento,Suivi,Follow-up
+reports.no_tasks,No tasks,Keine Aufgaben,Sin tareas,Aucune tâche,Walang gawain
+reports.due_date,Due Date,Fälligkeitsdatum,Fecha de vencimiento,Date d'échéance,Deadline
+reports.priority,Priority,Priorität,Prioridad,Priorité,Prioridad
+reports.task,Task,Aufgabe,Tarea,Tâche,Gawain
+reports.overdue,OVERDUE,ÜBERFÄLLIG,VENCIDO,EN RETARD,LAMPAS SA DEADLINE
+reports.no_pending,No pending tasks,Keine ausstehenden Aufgaben,Sin tareas pendientes,Aucune tâche en attente,Walang nakabinbing gawain
+reports.completed,Completed,Abgeschlossen,Completado,Terminé,Natapos
+reports.no_completed,No completed tasks,Keine abgeschlossenen Aufgaben,Sin tareas completadas,Aucune tâche terminée,Walang natapos na gawain
+reports.contact_history,Contact History,Kontaktverlauf,Historial de contacto,Historique de contact,Kasaysayan ng Contact
+reports.no_history,No history entries,Keine Verlaufseinträge,Sin entradas de historial,Aucune entrée d'historique,Walang history entry
+reports.total,total,gesamt,total,total,kabuuan
+reports.no_timeline,No timeline entries for selected date range,Keine Timeline-Einträge für den ausgewählten Datumsbereich,Sin entradas de línea de tiempo para el rango de fechas seleccionado,Aucune entrée de chronologie pour la plage de dates sélectionnée,Walang timeline entry para sa napiling petsa
+reports.date,Date,Datum,Fecha,Date,Petsa
+reports.title,Title,Titel,Título,Titre,Pamagat
+reports.details,Details,Details,Detalles,Détails,Mga Detalye
+reports.tasks_overview,Tasks Overview,Aufgabenübersicht,Vista general de tareas,Aperçu des tâches,Pangkalahatang-ideya ng Gawain
+reports.detailed_report,Detailed Report,Detaillierter Bericht,Informe detallado,Rapport détaillé,Detalyadong Ulat
+reports.basic_info,Basic Information,Grundinformationen,Información básica,Informations de base,Pangunahing Impormasyon
+reports.label,Label,Etikett,Etiqueta,Étiquette,Label
+reports.value,Value,Wert,Valor,Valeur,Halaga
+reports.address,Address,Adresse,Dirección,Adresse,Address
+reports.platform,Platform,Plattform,Plataforma,Plateforme,Platform
+reports.url,URL,URL,URL,URL,URL
+reports.remarks,Remarks,Bemerkungen,Observaciones,Remarques,Mga Puna
